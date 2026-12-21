@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌙 Nevermiss to Everdone
+# Nevermiss to Everdone
 
 **An unofficial companion dashboard for *Neverness to Everness***
 
@@ -11,7 +11,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-[🇬🇧 English](#english) · [🇩🇪 Deutsch](#deutsch)
+[English](#english) · [Deutsch](#deutsch)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 <a id="english"></a>
 
-## 🇬🇧 English
+## English
 
 ### Overview
 
@@ -27,13 +27,13 @@ Nevermiss to Everdone keeps track of your dailies, weeklies and checklists in *N
 
 ### Features
 
-- 📅 **Dailies & weeklies** tracker with checklists per section
+- **Dailies & weeklies** tracker with checklists per section
 - ⏰ **Reset timers** for daily and weekly resets in your chosen time zone
-- 📝 **Personal todo list** that never resets
-- 👤 **Guest mode**: start right away, progress is stored in the browser
-- ☁️ **Accounts** with email/password or Google sign-in to sync progress
-- 🔗 **Quick links** to map, wiki and build guides
-- 🌍 **English and German** interface, responsive on desktop and mobile
+- **Personal todo list** that never resets
+- **Guest mode**: start right away, progress is stored in the browser
+- **Accounts** with email/password or Google sign-in to sync progress
+- **Quick links** to map, wiki and build guides
+- **English and German** interface, responsive on desktop and mobile
 
 ### Tech stack
 
@@ -85,7 +85,7 @@ No longer actively developed and will not receive further updates. This is an un
 
 <a id="deutsch"></a>
 
-## 🇩🇪 Deutsch
+## Deutsch
 
 ### Überblick
 
@@ -93,13 +93,13 @@ Nevermiss to Everdone behält deine Dailys, Weeklys und Checklisten in *Nevernes
 
 ### Funktionen
 
-- 📅 **Dailys & Weeklys** mit Checklisten pro Bereich
+- **Dailys & Weeklys** mit Checklisten pro Bereich
 - ⏰ **Reset-Timer** für tägliche und wöchentliche Resets in deiner Zeitzone
-- 📝 **Eigene Todo-Liste**, die nie zurückgesetzt wird
-- 👤 **Gastmodus**: sofort loslegen, der Fortschritt bleibt im Browser
-- ☁️ **Konten** mit E-Mail/Passwort oder Google-Login zum Synchronisieren
-- 🔗 **Schnellzugriff** auf Karte, Wiki und Build-Guides
-- 🌍 Oberfläche auf **Englisch und Deutsch**, passt sich Desktop und Handy an
+- **Eigene Todo-Liste**, die nie zurückgesetzt wird
+- **Gastmodus**: sofort loslegen, der Fortschritt bleibt im Browser
+- **Konten** mit E-Mail/Passwort oder Google-Login zum Synchronisieren
+- **Schnellzugriff** auf Karte, Wiki und Build-Guides
+- Oberfläche auf **Englisch und Deutsch**, passt sich Desktop und Handy an
 
 ### Technik
 
@@ -150,5 +150,5 @@ Wird nicht mehr aktiv weiterentwickelt und bekommt keine Updates mehr. Inoffizie
 ---
 
 <div align="center">
-<sub>Made with ❤️ by <b>Ioannis Toptsis (Janni)</b> · <a href="https://janni.fun">janni.fun</a> · <a href="https://janni.fun/discord">Discord</a></sub>
+<sub>Made by <b>Ioannis Toptsis (Janni)</b> · <a href="https://janni.fun">janni.fun</a> · <a href="https://janni.fun/discord">Discord</a></sub>
 </div>
